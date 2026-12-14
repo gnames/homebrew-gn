@@ -1,8 +1,8 @@
 class Gnverifier < Formula
   desc 'Verifies scientific names via exact and fuzzy matching'
   homepage 'https://github.com/gnames/gnverifier'
-  url 'https://github.com/gnames/gnverifier/archive/v1.3.8.tar.gz'
-  sha256 '907ae99cf1c5a8478df6687841d9965f5175fb875e50a64d9db96747904604b0'
+  url 'https://github.com/gnames/gnverifier/archive/v1.3.10.tar.gz'
+  sha256 '78bf60d83bac53106ede27d2ec8a9397dd1018fac2efbe86526e6c39f4678bda'
   license 'MIT'
 
   depends_on 'go' => :build
